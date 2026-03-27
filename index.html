@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courtyard Design Works</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for elegant UI icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">Courtyard Design Works</div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <a href="#" class="open-booking-trigger" style="color: var(--c-accent); font-weight: 600;">Schedule
+                    Booking</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">
+                    <i class="ph ph-moon" id="theme-icon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content text-center"
+            style="margin: 0 auto; display: flex; flex-direction: column; align-items: center;">
+            <div class="hero-badge">Architecture & Interior</div>
+            <h1>Spaces that <span>Breathe</span>.</h1>
+            <p>Elevating architectural design through sustainable, modern, and harmonious spaces.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">Our Works</a>
+                <a href="#about" class="btn btn-outline">Discover More</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <div class="section-header">
+                        <h2 class="section-title">Rooted in <span>Nature</span></h2>
+                        <p class="section-subtitle">About Us</p>
+                    </div>
+                    <p class="lead">We believe architecture is about creating spaces where
+                        people can live, work, and connect comfortably.</p>
+                    <p>We keep our designs thoughtful and practical by combining modern ideas with careful planning.</p>
+
+                    <div class="about-stats-inline">
+                        <div class="stat"><span class="number">10+</span><span class="label">Years Exp</span></div>
+                        <div class="stat"><span class="number">15+</span><span class="label">Projects</span></div>
+                        <div class="stat"><span class="number">100+</span><span class="label">Satisfied</span></div>
+                    </div>
+                </div>
+                <div class="about-image-wrapper">
+                    <div class="about-image mock-img-about"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-secondary">
+        <div class="container">
+            <div class="section-header text-center">
+                <p class="section-subtitle">Portfolio</p>
+                <h2 class="section-title">Selected Works</h2>
+            </div>
+            <div class="project-grid">
+                <div class="project-card group" data-img="image1.jpg" data-title="Mohan Residency"
+                    data-address="Bangalore Urban" data-owner="Mr. Mohan & Family"
+                    data-info="A comprehensive residential project built in 2026.">
+                    <div class="project-image mock-img-p1"></div>
+                    <div class="project-info">
+                        <h3>Mohan Residency</h3>
+                        <p>Bangalore Urban • 2026</p>
+                    </div>
+                </div>
+                <div class="project-card group" data-img="image2.jpg" data-title="Dheeraj Residency"
+                    data-address="Bangalore Urban" data-owner="Mr. Dheeraj & Family"
+                    data-info="Modern urban living completed in 2024.">
+                    <div class="project-image mock-img-p2"></div>
+                    <div class="project-info">
+                        <h3>Dheeraj Residency</h3>
+                        <p>Bangalore Urban • 2024</p>
+                    </div>
+                </div>
+                <div class="project-card group" data-img="image3.jpg" data-title="Atcham Villa"
+                    data-address="Kollegal City" data-owner="Mr. Suraj Atcham & Family"
+                    data-info="A tranquil hospitality space built in 2023.">
+                    <div class="project-image mock-img-p3"></div>
+                    <div class="project-info">
+                        <h3>Atcham Villa</h3>
+                        <p>Kollegal City • 2023</p>
+                    </div>
+                </div>
+                <div class="project-card group" data-img="image4 new.jpg" data-title="Mahadeva Residency"
+                    data-address="Bangalore Urban" data-owner="Mr. Mahadeva & Family"
+                    data-info="A fine example of urban architecture from 2024.">
+                    <div class="project-image mock-img-p4"></div>
+                    <div class="project-info">
+                        <h3>Mahadeva Residency</h3>
+                        <p>Bangalore Urban • 2024</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-large">
+                <a href="#" class="btn btn-outline">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container text-center">
+            <h2 class="section-title mb-sm">Let's Talk.</h2>
+            <p class="lead mb-large">Ready to start your next visionary project? Connect with our team of elite
+                designers.</p>
+
+            <div class="contact-details-centered">
+                <a href="mailto:courtyarddesignworks@gmail.com" class="contact-link"><i class="ph ph-envelope"></i>
+                    courtyarddesignworks@gmail.com</a>
+                <a href="tel:+919880419944" class="contact-link"><i class="ph ph-phone"></i> +91 9880419944</a>
+                <div class="contact-link address-link"><i class="ph ph-map-pin"></i> Sai Aavaas, 1260, 13th Cross
+                    Road,<br>Girinagar Phase-2, Bangalore, Pin: 560085</div>
+
+                <button class="btn btn-primary btn-shine w-full mt-md open-booking-trigger"
+                    style="justify-content: center; padding: 1rem;">
+                    <i class="ph ph-calendar-plus" style="font-size: 1.25rem;"></i> Book Appointment
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Courtyard.</h3>
+                <p>Architectural excellence rooted in nature.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#"><i class="ph ph-instagram-logo"></i> Instagram</a>
+                <a href="#"><i class="ph ph-linkedin-logo"></i> LinkedIn</a>
+                <a href="#"><i class="ph ph-twitter-logo"></i> Twitter</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Courtyard Design Works. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- BOOKING MODAL (Animated) -->
+    <div class="booking-backdrop" id="booking-modal">
+        <div class="booking-panel">
+            <button class="close-modal-btn" id="close-booking-btn" aria-label="Close modal">
+                <i class="ph ph-x"></i>
+            </button>
+            <div class="panel-content">
+                <div class="booking-header text-center">
+                    <h2>Schedule a Consultation</h2>
+                    <p>Meet me to discuss your architectural vision.</p>
+                </div>
+
+                <div class="booking-steps">
+                    <!-- Step 1 -->
+                    <form id="booking-form" class="booking-form" action="https://formspree.io/f/xeerbdvd" method="POST">
+
+                        <!-- 1. Client Details -->
+                        <div class="form-section">
+                            <h4 class="form-section-title">1. Client Details</h4>
+                            <div class="form-grid">
+                                <div class="input-group" style="grid-column: 1 / -1;">
+                                    <label>Full Name</label>
+                                    <input type="text" name="FullName" placeholder="John Doe" required>
+                                </div>
+                                <div class="input-group">
+                                    <label>Phone Number</label>
+                                    <input type="tel" name="Phone" placeholder="+91 9876543210" required>
+                                </div>
+                                <div class="input-group">
+                                    <label>Email Address</label>
+                                    <input type="email" name="email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2. Project Basics -->
+                        <div class="form-section">
+                            <h4 class="form-section-title">2. Project Basics</h4>
+                            <div class="form-grid">
+                                <div class="input-group" style="grid-column: 1 / -1;">
+                                    <label>Project Location (City/Area)</label>
+                                    <input type="text" name="ProjectLocation" placeholder="e.g. Jayanagar, Bangalore" required>
+                                </div>
+                                <div class="input-group">
+                                    <label>Project Type</label>
+                                    <div class="input-icon-wrapper">
+                                        <i class="ph ph-house"></i>
+                                        <select name="ProjectType" required>
+                                            <option value="" disabled selected>Select type</option>
+                                            <option value="Home">Home Architecture</option>
+                                            <option value="Renovation">Renovation</option>
+                                            <option value="Commercial">Work Space / Office</option>
+                                            <option value="Other">Other</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="input-group">
+                                    <label>Plot Size / Approx Area</label>
+                                    <input type="text" name="PlotSize" placeholder="e.g. 2400 sq.ft.">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3. Timeline & Budget -->
+                        <div class="form-section">
+                            <h4 class="form-section-title">3. Timeline & Budget</h4>
+                            <div class="form-grid">
+                                <div class="input-group">
+                                    <label>Expected Start Date</label>
+                                    <input type="text" name="ExpectedStartDate" placeholder="e.g. Next Month" required>
+                                </div>
+                                <div class="input-group">
+                                    <label>Any Deadline</label>
+                                    <input type="text" name="Deadline" placeholder="e.g. Before Diwali">
+                                </div>
+                                <div class="input-group" style="grid-column: 1 / -1;">
+                                    <label>Budget Range (Recommended)</label>
+                                    <div class="input-icon-wrapper">
+                                        <i class="ph ph-currency-inr"></i>
+                                        <select name="BudgetRange">
+                                            <option value="" disabled selected>Select approx range</option>
+                                            <option value="Under 50L">Under 50 Lakhs</option>
+                                            <option value="50L - 1Cr">50 Lakhs - 1 Crore</option>
+                                            <option value="1Cr - 3Cr">1 Crore - 3 Crores</option>
+                                            <option value="Above 3Cr">Above 3 Crores</option>
+                                            <option value="Undecided">Undecided / Rather not say</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4. Booking Info -->
+                        <div class="form-section">
+                            <h4 class="form-section-title">4. Booking Info</h4>
+                            <div class="form-grid">
+                                <div class="input-group" style="grid-column: 1 / -1;">
+                                    <label>Preferred Consultation Mode</label>
+                                    <div class="input-icon-wrapper">
+                                        <i class="ph ph-video-camera"></i>
+                                        <select name="ConsultationMode" required>
+                                            <option value="" disabled selected>Select mode</option>
+                                            <option value="Call">Phone Call</option>
+                                            <option value="Online">Online Video Meeting</option>
+                                            <option value="In-Person">In-Person Meeting (Bangalore Office)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="input-group">
+                                    <label>Preferred Date</label>
+                                    <div class="input-icon-wrapper">
+                                        <i class="ph ph-calendar"></i>
+                                        <select name="PreferredDate" required id="book-date-dynamic">
+                                            <option value="" disabled selected>Pick a Day</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="input-group">
+                                    <label>Preferred Time Slot</label>
+                                    <div class="input-icon-wrapper">
+                                        <i class="ph ph-clock"></i>
+                                        <select name="PreferredTimeSlot" required>
+                                            <option value="" disabled selected>Pick a Slot</option>
+                                            <option value="11:30 AM">11:30 AM</option>
+                                            <option value="02:00 PM">02:00 PM</option>
+                                            <option value="04:30 PM">04:30 PM</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="input-group" style="grid-column: 1 / -1; margin-top: 0.5rem;">
+                                    <label>Brief Requirement Description</label>
+                                    <input type="text" name="BriefDescription" placeholder="One line about your specific need...">
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-shine w-full mt-sm form-submit-btn">
+                            Confirm Booking <i class="ph ph-arrow-right"></i>
+                        </button>
+                    </form>
+
+                    <!-- Success State -->
+                    <div id="booking-success" class="booking-success hidden">
+                        <div class="success-animation">
+                            <div class="check-circle">
+                                <i class="ph ph-check"></i>
+                            </div>
+                        </div>
+                        <h3>Thank You for your time!</h3>
+                        <p>We are processing your booking and will be proceeding with the necessary arrangements for
+                            the same.</p>
+                        <button class="btn btn-outline w-full" id="done-booking-btn">Done</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Decorative Visual in modal -->
+            <div class="panel-visual">
+                <div class="visual-gradient"></div>
+                <div class="visual-quote">
+                    "Great architecture is the intersection of art and nature."
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROJECT DETAILS MODAL -->
+    <div class="project-backdrop" id="project-modal">
+        <div class="project-panel">
+            <button class="close-modal-btn" id="close-project-btn" aria-label="Close modal">
+                <i class="ph ph-x"></i>
+            </button>
+            <div class="project-modal-content">
+                <div class="project-modal-image-container">
+                    <img src="" id="pm-img" alt="Project Image">
+                </div>
+                <div class="project-modal-divider"></div>
+                <div class="project-modal-details">
+                    <h2 id="pm-title">Project Title</h2>
+                    <div class="pm-info-grid">
+                        <div class="pm-info-group">
+                            <p class="pm-label">Location</p>
+                            <p id="pm-address" class="pm-value">Project Address</p>
+                        </div>
+                        <div class="pm-info-group">
+                            <p class="pm-label">Owner</p>
+                            <p id="pm-owner" class="pm-value">Owner Name</p>
+                        </div>
+                    </div>
+                    <div class="pm-info-group mt-sm">
+                        <p class="pm-label">Additional Information</p>
+                        <p id="pm-info" class="pm-value text-muted">Additional information about the project goes here.
+                            It describes the vision and architectural approach.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+
+    <!-- MAIN SCRIPT -->
+    <script src="script.js"></script>
+</body>
+
+</html>
